@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Espace bailleur | Éyang Cités</title>
+        <link rel="stylesheet" href="style1.css"></head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="bailleur.html">
+            <span class="brand-mark">É</span>
+            <span>ÉYANG <b>CITÉS</b></span>
+        </a>
+        <nav><a class="active" href="bailleur.html">Mon tableau de bord</a></nav>
+        <div class="top-actions"><a class="btn btn-outline" href="index.html">Voir l'espace utilisateur</a><button class="btn btn-outline" data-logout>Déconnexion</button></div></header>
+    <main class="dashboard-wrap">
+        <div class="dashboard-heading"></main><div>
+        <div class="eyebrow">ESPACE BAILLEUR</div>
+        <h1>Gérez vos cités</h1>
+        <p class="muted">Ajoutez une cité ou mettez à jour les informations de vos logements.</p>
+        </div><button class="btn btn-primary" id="addCiteBtn">＋ Ajouter une cité</button></div>
+        <div class="stats-grid"><article class="stat-card"><span>Mes cités</span><strong id="myCiteCount">0</strong></article><article class="stat-card"><span>Statut</span><strong class="stat-small">Espace actif</strong></article><article class="stat-card"><span>Profil</span><strong class="stat-small">Bailleur</strong></article></div>
+    <section class="panel">
+        <div class="panel-heading"><div>
+        <h2>Mes cités enregistrées</h2><p class="muted">Les cités ajoutées depuis ce navigateur apparaîtront ici.</p></div></div>
+        <div id="landlordList" class="landlord-list"></div>
+    </section>
+    </main>
+     <div class="modal hidden" id="citeFormModal"><div class="modal-box"><button class="modal-close" id="closeFormModal">×</button><div class="eyebrow">GESTION DES CITÉS</div><h2 id="formTitle">Ajouter une cité</h2><form id="citeForm"><input type="hidden" id="editId"><label for="citeName">Nom de la cité</label><input id="citeName" required placeholder="Ex. Résidence universitaire"><label for="citeSector">Secteur</label><select id="citeSector"><option>Éyang 1</option><option>Éyang 2</option><option>Éyang 3</option></select><label for="citePrice">Prix mensuel (FCFA)</label><input id="citePrice" type="number" min="0" placeholder="Ex. 25000"><label for="citeRooms">Caractéristiques</label><input id="citeRooms" placeholder="Ex. Chambre simple, douche, cuisine"><label for="citeDescription">Description</label><textarea id="citeDescription" rows="4" placeholder="Présentez votre cité..."></textarea><button class="btn btn-primary btn-full" type="submit">Enregistrer la cité</button></form></div></div>
+</body>
+</html>

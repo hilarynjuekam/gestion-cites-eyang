@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head><meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Administration | Éyang Cités</title>
+     <link rel="stylesheet" href="style1.css"></head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="admin.html">
+        <span class="brand-mark">É</span>
+        <span>ÉYANG <b>CITÉS</b></span>
+        </a>
+        <nav>
+        <a class="active" href="admin.html">Administration</a>
+        </nav><div class="top-actions">
+        <button class="btn btn-outline" data-logout>Déconnexion</button>
+        </div>
+    </header>
+    <main class="dashboard-wrap">
+        <div class="dashboard-heading"><div><div class="eyebrow">ESPACE ADMINISTRATEUR</div>
+           <h1>Bienvenue dans l'administration</h1>
+           <p class="muted">Vous pouvez naviguer entre les deux espaces de la plateforme.</p>
+           </div>
+           </div>
+        <div class="admin-choice-grid">
+           <a class="admin-choice" href="index.html">
+          <span class="choice-icon">⌂</span>
+          <h2>Espace utilisateur</h2>
+          <p>Consulter les cités, effectuer des recherches et voir les informations disponibles.</p>
+          <span class="choice-link">Ouvrir l'espace utilisateur →</span>
+          </a>
+          <a class="admin-choice" href="bailleur.html">
+          <span class="choice-icon">▤</span>
+          <h2>Espace bailleur</h2>
+          <p>Ajouter des cités, modifier leurs informations et gérer les annonces.</p>
+          <span class="choice-link">Ouvrir l'espace bailleur →</span></a>
+        </div>
+        <section class="panel admin-note">
+          <h2>Rôle de l'administrateur</h2>
+          <p>Dans cette première version, l'administrateur peut accéder aux deux interfaces. La gestion réelle des comptes, des permissions et des données devra être sécurisée côté serveur lors de la connexion à votre API et à MySQL.
+    
+           </p>
+        </section>
+    </main>
+</body>
+</html>

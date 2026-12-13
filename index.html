@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez et comparez les cités de la zone d'Éyang.">
+  <title>Éyang Cités | Trouvez votre logement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Éyang Cités, accueil">
+      <span class="brand-mark">⌂</span>
+      <span><strong>ÉYANG <b>CITÉS</b></strong><small>Découvrir · Rechercher · Comparer</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#cites">Toutes les cités</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#cites">Explorer les cités <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> GUIDE DES LOGEMENTS À ÉYANG</span>
+        <h1>Trouvez votre <em>cité</em><br>à Éyang en quelques clics.</h1>
+        <p>Explorez les cités de la zone, découvrez leurs caractéristiques et trouvez les informations dont vous avez besoin.</p>
+        <form class="search-panel" id="searchForm">
+          <label class="search-field">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Rechercher une cité..." aria-label="Rechercher une cité">
+          </label>
+          <label class="filter-field">
+            <span>⌖</span>
+            <select id="areaFilter" aria-label="Filtrer par secteur">
+              <option value="">Tous les secteurs</option>
+              <option value="Centre">Éyang Centre</option>
+              <option value="Carrefour">Éyang Carrefour</option>
+              <option value="Baptistère">Éyang Baptistère</option>
+              <option value="Autre">Autres secteurs</option>
+            </select>
+          </label>
+          <button type="submit" class="search-button">Rechercher <span>→</span></button>
+        </form>
+        <div class="hero-note"><span>✓</span> Toutes les informations sur les cités réunies au même endroit</div>
+      </div>
+      <div class="hero-count"><strong>20</strong><span>cités à<br> découvrir</span></div>
+    </section>
+
+    <section class="section listings" id="cites">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">EXPLOREZ ÉYANG</span>
+          <h2>Découvrez les cités</h2>
+          <p>Consultez les informations disponibles sur les différentes cités de la zone.</p>
+        </div>
+        <span class="result-count" id="resultCount">20 cités</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="Filtrer les cités">
+          <button class="chip selected" data-filter="all">Toutes</button>
+          <button class="chip" data-filter="Centre">Éyang Centre</button>
+          <button class="chip" data-filter="Carrefour">Carrefour</button>
+          <button class="chip" data-filter="Baptistère">Baptistère</button>
+          <button class="chip" data-filter="Autre">Autres</button>
+        </div>
+        <select id="sortSelect" class="sort-select" aria-label="Trier les cités">
+          <option value="az">Trier : A à Z</option>
+          <option value="za">Trier : Z à A</option>
+        </select>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span><h3>Aucune cité trouvée</h3><p>Essayez un autre nom ou modifiez votre filtre.</p>
+        <button class="outline-button" id="resetSearch">Réinitialiser</button>
+      </div>
+    </section>
+
+    <section class="about-band" id="apropos">
+      <div class="about-intro"><span class="section-kicker">POURQUOI ÉYANG CITÉS ?</span><h2>La recherche d'une cité devient plus simple.</h2></div>
+      <div class="benefit"><span class="benefit-icon">⌕</span><div><strong>Recherche facile</strong><p>Retrouvez rapidement une cité.</p></div></div>
+      <div class="benefit"><span class="benefit-icon">✓</span><div><strong>Informations utiles</strong><p>Consultez les caractéristiques disponibles.</p></div></div>
+      <div class="benefit"><span class="benefit-icon">⌖</span><div><strong>Repérage pratique</strong><p>Identifiez le secteur de chaque cité.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><span class="section-kicker">UNE QUESTION ?</span><h2>Vous souhaitez en savoir plus ?</h2><p>Contactez l'équipe du projet pour obtenir des renseignements sur la plateforme.</p></div>
+      <a class="search-button" href="mailto:contact@eyangcites.example">Nous contacter <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">⌂</span><span><strong>ÉYANG <b>CITÉS</b></strong><small>Découvrir · Rechercher · Comparer</small></span></a>
+    <p>Une plateforme pour découvrir les cités d'Éyang.</p>
+    <span class="copyright">© <span id="year"></span> Éyang Cités · Projet académique</span>
+  </footer>
+
+  <dialog class="details-dialog" id="detailsDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Fermer">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="js/script.js"></script>
+</body>
+</html>
